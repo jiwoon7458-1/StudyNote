@@ -6,7 +6,11 @@
 SourceTree
 수정,날짜,시간 기록하는것뿐만 아니라 파일 백업도 가능.
 
-Git => CLI
+Git => CLI (Command Line Interface)
+텍스트로 된 명령어 ex) CMD(명령어 프롬프트) , Power Shell
+
+텍스트 내용을 바꾸면 SourceTree에 -> 파일 상태를 보면
+스테이지에 올라가지 않은 파일 , 스테이지에 올라간 파일 2개로 구분이 된다.
 
 1) github에서 내가 저장한 문서여는 법 
   1. 우측 본인 프로필 -> Repositiories
@@ -15,7 +19,7 @@ Git => CLI
 
 2) SourceTree에서 파일 보내는 법
   1. push 클릭
-  2. 푸시? 체크 -> 푸시 버튼 클릭
+  2. 푸시 체크 -> 푸시 버튼 클릭
 
 + 원격
 url 입력 -> github 계정과 연결.
