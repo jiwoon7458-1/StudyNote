@@ -22,8 +22,11 @@ Git => CLI (Command Line Interface)
   2. 푸시 체크 -> 푸시 버튼 클릭
 
 + 원격
-url 입력 -> github 계정과 연결.
+url 입력 -> github 계정과 연결
 
+github에서 파일을 다운로드할때, 
+Download zip 을 사용하는 것 보다는 SourceTree에서 url 주소를 활용해 가져오는것이
+더 괜찮은 선택이다.
 
 3) 클론 복제
   1. 소스 경로/ URL 부분 -> 복제하고자 하는 github 주소
