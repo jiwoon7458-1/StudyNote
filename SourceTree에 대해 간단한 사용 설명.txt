@@ -1,8 +1,9 @@
-생각 정리 중...
+[          SourceTree          ]
 
 
-SourceTree
-수정,날짜,시간 기록하는것뿐만 아니라 파일 백업도 가능.
+
+
+SourceTree에서는 수정,날짜,시간 기록하는것뿐만 아니라 파일 백업도 가능.
 
 Git => CLI (Command Line Interface)
 텍스트로 된 명령어 ex) CMD(명령어 프롬프트) , Power Shell
